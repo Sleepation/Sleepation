@@ -69,6 +69,10 @@ JavaFX &nbsp;
 [LinkedIn](https://linkedin.com/in/thomas-alexandrescu) · [Email](mailto:thomasalexandrescu@gmail.com)
 
 <p align="center">
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Sleepation)](https://git.io/streak-stats)
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sleepation/Sleepation/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sleepation/Sleepation/output/github-snake.svg">
