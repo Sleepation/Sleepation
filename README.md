@@ -20,9 +20,10 @@ A Discord bot that lets people subscribe to servers and read their news in one p
 <img src="https://cdn.simpleicons.org/supabase" height="16" alt=""> Supabase &nbsp;
 <img src="https://cdn.simpleicons.org/postgresql" height="16" alt=""> PostgreSQL
 
-### [Personal Website](https://github.com/Sleepation/PersonalWebsite)
+### [Personal Website](https://personalwebsite-zcyb.onrender.com)
 
 My portfolio site, with a Spring Boot backend that pulls my top projects and their READMEs from the GitHub API and caches them for an hour. It is also where I experimented with WebGL shaders.
+Github link is here: [https://github.com/Sleepation/PersonalWebsite]
 
 <img src="https://cdn.simpleicons.org/openjdk/black/white" height="16" alt=""> Java &nbsp;
 <img src="https://cdn.simpleicons.org/springboot" height="16" alt=""> Spring Boot &nbsp;
