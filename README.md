@@ -1,5 +1,5 @@
 <img src="./assets/firetop.svg" width="100%" />
-<img src="./assets/firetitle.svg" width="100%">
+<img src="./assets/firetitle.svg" width="50%">
 
 I like turning real-world problems into practical software, mostly across full-stack development, backend engineering, and AI/ML.
 
