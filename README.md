@@ -66,9 +66,9 @@ JavaFX &nbsp;
 
 ## Get in touch
 
-- [LinkedIn](https://linkedin.com/in/thomas-alexandrescu)
-- [Email](mailto:thomasalexandrescu@gmail.com)
-- [Portfolio](https://personalwebsite-zcyb.onrender.com/html/about.html)
+- ### [LinkedIn](https://linkedin.com/in/thomas-alexandrescu)
+- ### [Email](mailto:thomasalexandrescu@gmail.com)
+- ### [Portfolio](https://personalwebsite-zcyb.onrender.com/html/about.html)
 
 <p align="center">
   <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak"></a>
