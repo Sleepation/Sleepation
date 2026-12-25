@@ -1,9 +1,5 @@
 <img src="./assets/firetop.svg" width="100%" />
 
-# Hey, I'm Thomas 👋
-
-**Software Engineering student at McGill University**
-
 I like turning real-world problems into practical software, mostly across full-stack development, backend engineering, and AI/ML.
 
 ## Right now
