@@ -21,7 +21,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg?palette=forgejo-light
-            dist/github-snake-dark.svg?palette=forgejo-light
+            dist/github-snake-dark.svg?palette=forgejo-dark
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v5
