@@ -9,9 +9,8 @@ I like turning real-world problems into practical software, mostly across full-s
 ## Right now
 
 - 🎓 Studying Software Engineering at McGill
-- 🔨 Building my [personal website](https://github.com/Sleepation/PersonalWebsite) with Spring Boot
-- 🌱 Experimenting with WebGL and GLSL shaders
-- 🔎 Looking for a software engineering internship
+- 🛠️ Currently building an AI and full-stack project with Google Developers Group
+- 🔎 Looking for a summer 2027 software engineering internship
 
 ## Projects
 
@@ -26,7 +25,7 @@ A Discord bot that lets people subscribe to servers and read their news in one p
 
 ### [Personal Website](https://github.com/Sleepation/PersonalWebsite)
 
-My portfolio site, with a Spring Boot backend that pulls my top projects and their READMEs from the GitHub API and caches them for an hour. It is also where I experiment with WebGL shaders.
+My portfolio site, with a Spring Boot backend that pulls my top projects and their READMEs from the GitHub API and caches them for an hour. It is also where I experimented with WebGL shaders.
 
 <img src="https://cdn.simpleicons.org/openjdk/black/white" height="16" alt=""> Java &nbsp;
 <img src="https://cdn.simpleicons.org/springboot" height="16" alt=""> Spring Boot &nbsp;
@@ -36,7 +35,7 @@ My portfolio site, with a Spring Boot backend that pulls my top projects and the
 
 ### [Library Management System](https://github.com/Sleepation/LibraryManagementSystem-FALL2025)
 
-A desktop app for managing books and students, including rentals, returns, and a rental history for each student. Data is saved to disk, so it survives a restart.
+A desktop app for managing books and students, including rentals, returns, and a rental history for each student. Data is saved in the disk, so it survives a restart.
 
 <img src="https://cdn.simpleicons.org/openjdk/black/white" height="16" alt=""> Java &nbsp;
 JavaFX &nbsp;
@@ -44,7 +43,7 @@ JavaFX &nbsp;
 
 ### [Money Game](https://github.com/Sleepation/MoneyGame)
 
-A desktop game about spending wisely: choose a category, pick a number, and see what it costs you. The goal is to complete as many actions as possible before the money runs out.
+A desktop game about spending wisely: choose a category, roll a dice, and see what it costs you. The goal is to complete as many actions as possible before your money runs out.
 
 <img src="https://cdn.simpleicons.org/openjdk/black/white" height="16" alt=""> Java &nbsp;
 JavaFX &nbsp;
