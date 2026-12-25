@@ -1,3 +1,4 @@
+<img src="./assets/firetop.svg" width="100%" />
 # Hey, I'm Thomas 👋
 
 **Software Engineering student at McGill University**
@@ -79,3 +80,5 @@ JavaFX &nbsp;
     <img src="https://raw.githubusercontent.com/Sleepation/Sleepation/output/github-snake.svg" alt="Animated snake eating my GitHub contribution graph">
   </picture>
 </p>
+
+<img src="./assets/firebottom.svg" width="100%" />
