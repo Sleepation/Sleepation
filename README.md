@@ -69,7 +69,7 @@ JavaFX &nbsp;
 [LinkedIn](https://linkedin.com/in/thomas-alexandrescu) · [Email](mailto:thomasalexandrescu@gmail.com)
 
 <p align="center">
-[![GitHub Streak](https://streak-stats.demolab.com/?user=Sleepation)](https://git.io/streak-stats)
+  <a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub Streak"></a>
 </p>
 
 <p align="center">
